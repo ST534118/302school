@@ -352,3 +352,4 @@ public class LegendOfTheCrystal extends JPanel implements KeyListener {
 }
 
 //test
+//test//test//test
