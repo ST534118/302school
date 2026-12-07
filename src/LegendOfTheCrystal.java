@@ -350,3 +350,5 @@ public class LegendOfTheCrystal extends JPanel implements KeyListener {
         a.fillPolygon(new int[]{cx+9*s,cx+5*s,cx+1*s},new int[]{cy-7*s,cy-17*s,cy-7*s},3);
     }
 }
+
+//test
